@@ -1,0 +1,39 @@
+# Rajata Thamcharoensatit
+
+> Welcome to my desk. I study computer engineering at Kasetsart University. At MikeLab, I research AI and text summarization.
+
+## Portfolio
+
+- [Home](https://rjtpp.com/)
+- [About](https://rjtpp.com/about/)
+- [Privacy Policy](https://rjtpp.com/privacy/)
+- [Full portfolio as JSON](https://rjtpp.com/portfolio.json)
+- [Tools](https://rjtpp.com/#tools)
+- [Contact](https://rjtpp.com/#contact)
+
+## Projects
+
+- [S-ADAPT](https://rjtpp.com/projects/#project-s-adapt-stm32) — A desk lamp that adjusts to the light around it, built with an STM32.
+- [MCP File Search](https://rjtpp.com/projects/#project-mcp-server-file-search-tool) — Search files in different formats using regular expressions from an MCP client.
+- [Software Doc Skills](https://rjtpp.com/projects/#project-agent-software-doc-skills) — Agent skills for writing software documentation inspired by IEEE standards.
+- [FFT Benchmark Lab](https://rjtpp.com/projects/#project-fft-benchmark-lab) — Compare my fast Fourier transform implementations with SciPy’s FFT.
+- [ELEVATE-AI](https://rjtpp.com/projects/#project-elevate-ai) — An Arduino project exploring how AI-generated encouragement can help people working at a desk.
+- [HTML Table Viewer](https://rjtpp.com/projects/#project-html-table-viewer) — Open a CSV, TSV or JSONL file in a single HTML page without installing anything.
+- [Tennis Ball Detection](https://rjtpp.com/projects/#project-tennis-ball-detection) — A YOLOv8n model I fine-tuned to detect tennis balls.
+- [Medical O1 Reasoning SFT (TH)](https://rjtpp.com/projects/#project-medical-o1-reasoning-sft-th) — A Thai translation of the Medical O1 Reasoning dataset.
+- [AI Search](https://rjtpp.com/projects/#project-01204461-ai-search) — Experiments with informed search for my AI coursework.
+- [Piano to MIDI](https://rjtpp.com/projects/#project-dsp-piano-to-midi) — Turn a recording of a piano performance into editable MIDI notes.
+- [FoodCritic](https://rjtpp.com/projects/#project-foodcritic) — A restaurant review web app for my database systems course.
+- [Open WebUI File Search](https://rjtpp.com/projects/#project-open-webui-file-search-tool) — Search, read and navigate files from Open WebUI.
+- [ASCII Cam](https://rjtpp.com/projects/#project-ascii-cam) — Turn your live camera feed into ASCII art in your browser.
+- [ASCII Pic](https://rjtpp.com/projects/#project-ascii-pic) — Turn photos and videos into pictures made of text, right in your browser.
+- [Quick Math](https://rjtpp.com/projects/#project-kus-senior-project) — A mental arithmetic app for my high school senior project at KUS.
+- [Graph-based summarization](https://rjtpp.com/projects/graph-based-text-summarization/) — Use PageRank and TrustRank to select sentences, then evaluate summaries with ROUGE.
+- [TextGraphRank](https://rjtpp.com/projects/#project-textgraphrank) — A Python package for scoring text with PageRank and TrustRank.
+- [ROUGE Evaluation Tool](https://rjtpp.com/projects/#project-rouge-evaluation-tool) — Measure the overlap between a generated summary and a reference summary for my MikeLab research.
+- [StandUp-Mate](https://rjtpp.com/projects/#project-standup-mate) — A standalone Arduino companion for taking breaks while working at a desk.
+
+## Accomplishments
+
+- [Smart Factory Hackathon](https://rjtpp.com/accomplishments/#moment-smart-factory-2025) — 2025-12-15
+- [Super AI Engineer Season 5](https://rjtpp.com/accomplishments/#moment-ai-engineer-2025) — 2025-07-13
