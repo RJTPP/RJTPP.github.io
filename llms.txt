@@ -1,6 +1,6 @@
 # Rajata Thamcharoensatit
 
-> Welcome to my desk. I study computer engineering at Kasetsart University. At MikeLab, I research AI and text summarization.
+> I study computer engineering at Kasetsart University and research AI at MikeLab. I enjoy building things, whether they run in a browser or sit on my desk.
 
 ## Portfolio
 
@@ -33,10 +33,10 @@
 - [Quick Math](https://rjtpp.com/projects/#project-kus-senior-project) — A mental arithmetic app for my high school senior project at KUS.
 - [Graph-based summarization](https://rjtpp.com/projects/graph-based-text-summarization/) — Use PageRank and TrustRank to select sentences, then evaluate summaries with ROUGE.
 - [TextGraphRank](https://rjtpp.com/projects/#project-textgraphrank) — A Python package for scoring text with PageRank and TrustRank.
-- [ROUGE Evaluation Tool](https://rjtpp.com/projects/#project-rouge-evaluation-tool) — Measure the overlap between a generated summary and a reference summary for my MikeLab research.
+- [ROUGE Evaluation Tool](https://rjtpp.com/projects/#project-rouge-evaluation-tool) — Measure the overlap between a generated summary and a reference summary.
 - [StandUp-Mate](https://rjtpp.com/projects/#project-standup-mate) — A standalone Arduino companion for taking breaks while working at a desk.
 
 ## Accomplishments
 
-- [Smart Factory Hackathon](https://rjtpp.com/accomplishments/#moment-smart-factory-2025) — 2025-12-15
+- [1st Place — Sony Smart Factory Hackathon 2025](https://rjtpp.com/accomplishments/#moment-smart-factory-2025) — 2025-12-15
 - [Super AI Engineer Season 5](https://rjtpp.com/accomplishments/#moment-ai-engineer-2025) — 2025-07-13
