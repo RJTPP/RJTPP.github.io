@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper.C_TS3VOc.js";var t=document.querySelector(`#music`);if(t?.dataset.track){let{setupMusic:n}=await e(async()=>{let{setupMusic:e}=await import(`./music.Bonr8ibK.js`);return{setupMusic:e}},[]);n(t,t.dataset.track)}

@@ -13,20 +13,23 @@
 
 ## Projects
 
+- [Welkin](https://rjtpp.com/projects/#project-welkin) — A little window on your Mac where the light changes with your local sunrise, sunset and moon phase.
+- [htllm](https://rjtpp.com/projects/#project-htllm) — Chat privately with a model running in your browser or on your own server, and check its answers against your files.
 - [S-ADAPT](https://rjtpp.com/projects/#project-s-adapt-stm32) — A desk lamp that adjusts to the light around it, built with an STM32.
+- [ASCII Cam](https://rjtpp.com/projects/#project-ascii-cam) — Turn your camera, screen, photos or videos into ASCII art in real time. Everything stays in your browser.
+- [Tennis Ball Detection](https://rjtpp.com/projects/#project-tennis-ball-detection) — A YOLOv8n model I fine-tuned to detect tennis balls.
+- [Medical O1 Reasoning SFT (TH)](https://rjtpp.com/projects/#project-medical-o1-reasoning-sft-th) — A Thai translation of the Medical O1 Reasoning dataset.
+- [HTML Table Viewer](https://rjtpp.com/projects/#project-html-table-viewer) — Sort, filter and summarize CSV, TSV, JSON and JSONL files locally in a single browser tab.
+- [NVIDIA Idle Power Watchdog](https://rjtpp.com/projects/#project-nvidia-idle-power-watchdog) — A systemd watchdog for a headless Linux machine whose NVIDIA GPU draws too much power at idle.
+- [ComfyUI Docker](https://rjtpp.com/projects/#project-comfyui-docker) — Run ComfyUI on an NVIDIA GPU with a minimal CUDA Docker image.
 - [MCP File Search](https://rjtpp.com/projects/#project-mcp-server-file-search-tool) — Search files in different formats using regular expressions from an MCP client.
 - [Software Doc Skills](https://rjtpp.com/projects/#project-agent-software-doc-skills) — Agent skills for writing software documentation inspired by IEEE standards.
 - [FFT Benchmark Lab](https://rjtpp.com/projects/#project-fft-benchmark-lab) — Compare my fast Fourier transform implementations with SciPy’s FFT.
 - [ELEVATE-AI](https://rjtpp.com/projects/#project-elevate-ai) — An Arduino project exploring how AI-generated encouragement can help people working at a desk.
-- [HTML Table Viewer](https://rjtpp.com/projects/#project-html-table-viewer) — Open a CSV, TSV or JSONL file in a single HTML page without installing anything.
-- [Tennis Ball Detection](https://rjtpp.com/projects/#project-tennis-ball-detection) — A YOLOv8n model I fine-tuned to detect tennis balls.
-- [Medical O1 Reasoning SFT (TH)](https://rjtpp.com/projects/#project-medical-o1-reasoning-sft-th) — A Thai translation of the Medical O1 Reasoning dataset.
 - [AI Search](https://rjtpp.com/projects/#project-01204461-ai-search) — Experiments with informed search for my AI coursework.
 - [Piano to MIDI](https://rjtpp.com/projects/#project-dsp-piano-to-midi) — Turn a recording of a piano performance into editable MIDI notes.
 - [FoodCritic](https://rjtpp.com/projects/#project-foodcritic) — A restaurant review web app for my database systems course.
 - [Open WebUI File Search](https://rjtpp.com/projects/#project-open-webui-file-search-tool) — Search, read and navigate files from Open WebUI.
-- [ASCII Cam](https://rjtpp.com/projects/#project-ascii-cam) — Turn your live camera feed into ASCII art in your browser.
-- [ASCII Pic](https://rjtpp.com/projects/#project-ascii-pic) — Turn photos and videos into pictures made of text, right in your browser.
 - [Quick Math](https://rjtpp.com/projects/#project-kus-senior-project) — A mental arithmetic app for my high school senior project at KUS.
 - [Graph-based summarization](https://rjtpp.com/projects/graph-based-text-summarization/) — Use PageRank and TrustRank to select sentences, then evaluate summaries with ROUGE.
 - [TextGraphRank](https://rjtpp.com/projects/#project-textgraphrank) — A Python package for scoring text with PageRank and TrustRank.

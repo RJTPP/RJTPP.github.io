@@ -1,12 +1,60 @@
 {
   "repos": [
     {
+      "full_name": "RJTPP/welkin",
+      "description": "An illustrated desktop window for macOS that follows your local daylight, moon phases and seasons. Quietly animated, always offline.",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-13T10:13:17Z"
+    },
+    {
+      "full_name": "RJTPP/htllm",
+      "description": "Private AI chat in your browser. Run models in-browser with WebGPU or on your own server; your chats and files stay on this device. No backend, no account, no telemetry.",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-23T14:12:34Z"
+    },
+    {
       "full_name": "RJTPP/S-ADAPT-STM32",
       "description": "Adaptive desk lighting. Project–01204323 Electronic Laboratory for Embedded Systems",
       "language": "C",
       "stargazers_count": 2,
       "forks_count": 1,
       "updated_at": "2026-10-31T18:25:30Z"
+    },
+    {
+      "full_name": "RJTPP/ascii-cam",
+      "description": "Turn your camera, screen, images and videos into ASCII art in your browser. One HTML file, works offline.",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-14T17:26:24Z"
+    },
+    {
+      "full_name": "RJTPP/html-table-viewer",
+      "description": "A zero-dependency, single-file table viewer for CSV, TSV, JSON and JSONL / NDJSON files. Sort, filter, summarize and export, offline.",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-14T17:26:24Z"
+    },
+    {
+      "full_name": "RJTPP/nvidia-idle-power-watchdog",
+      "description": "Linux/systemd watchdog for elevated P8 idle power on a single headless NVIDIA GPU.",
+      "language": "Shell",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-09-23T22:16:41Z"
+    },
+    {
+      "full_name": "RJTPP/comfyui-docker",
+      "description": "Minimal NVIDIA/CUDA image for running ComfyUI with Docker",
+      "language": "Dockerfile",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-23T16:33:11Z"
     },
     {
       "full_name": "RJTPP/mcp-server-file-search-tool",
@@ -41,14 +89,6 @@
       "updated_at": "2025-07-28T11:47:57Z"
     },
     {
-      "full_name": "RJTPP/html-table-viewer",
-      "description": "A zero-dependency, lightweight, single-HTML table viewer for .csv, .tsv, and .jsonl / .ndjson files.",
-      "language": "HTML",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-02-14T03:06:10Z"
-    },
-    {
       "full_name": "RJTPP/01204461-ai-search",
       "description": "KU CPE 01204461 – Lab homework for inform search",
       "language": "Python",
@@ -79,22 +119,6 @@
       "stargazers_count": 2,
       "forks_count": 0,
       "updated_at": "2026-10-31T12:24:15Z"
-    },
-    {
-      "full_name": "RJTPP/ascii-cam",
-      "description": "Real-time ASCII camera using your browser",
-      "language": "HTML",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-02-14T03:06:05Z"
-    },
-    {
-      "full_name": "RJTPP/ascii-pic",
-      "description": "Convert any image or video into customizable ASCII art directly in your browser",
-      "language": "HTML",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-02-14T03:06:17Z"
     },
     {
       "full_name": "RJTPP/KUS-senior-project",
