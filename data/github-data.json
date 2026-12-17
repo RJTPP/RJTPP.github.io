@@ -9,6 +9,14 @@
       "updated_at": "2026-12-13T10:13:17Z"
     },
     {
+      "description": "Lightweight, self-hosted app for sharing small static websites. Upload HTML or ZIP files, create from templates, and share with a link.",
+      "forks_count": 0,
+      "full_name": "RJTPP/static-share",
+      "language": "Go",
+      "stargazers_count": 0,
+      "updated_at": "2026-12-16T21:13:08Z"
+    },
+    {
       "full_name": "RJTPP/htllm",
       "description": "Private AI chat in your browser. Run models in-browser with WebGPU or on your own server; your chats and files stay on this device. No backend, no account, no telemetry.",
       "language": "TypeScript",

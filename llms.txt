@@ -14,6 +14,7 @@
 ## Projects
 
 - [Welkin](https://rjtpp.com/projects/#project-welkin) — A little window on your Mac where the light changes with your local sunrise, sunset and moon phase.
+- [StaticShare](https://rjtpp.com/projects/#project-static-share) — A self-hosted Go app for publishing small websites from HTML files, ZIP archives or customizable templates. No database required.
 - [htllm](https://rjtpp.com/projects/#project-htllm) — Chat privately with a model running in your browser or on your own server, and check its answers against your files.
 - [S-ADAPT](https://rjtpp.com/projects/#project-s-adapt-stm32) — A desk lamp that adjusts to the light around it, built with an STM32.
 - [ASCII Cam](https://rjtpp.com/projects/#project-ascii-cam) — Turn your camera, screen, photos or videos into ASCII art in real time. Everything stays in your browser.
